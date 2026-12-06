@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Query</title>
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /> <!--Para usar icones do google-->
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="stylesheet" href="estilos/media-query.css">
 </head>
-<body onresize="menuTamanho()">
+<body onresize="menuTamanho()"> <!--Chama função JS-->
     <header>
         <h1>Meu Site</h1>
-         <span id="burguer" class="material-symbols-outlined" onclick="clickMenu()">menu</span>
+         <span id="burguer" class="material-symbols-outlined" onclick="clickMenu()">menu</span><!--Chama função JS-->
         <menu id="itens">
             <ul>
                 <li><a href="#">Opção 1</a></li>
@@ -32,8 +32,9 @@
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente, velit labore? Accusantium ab porro recusandae tempore beatae? Magni ipsam ratione totam. Voluptas doloremque laudantium atque quod quae perferendis pariatur aspernatur!</p>
         </article>
     </main>
-    <script>
 
+    <!--FUNÇÃO JS-->
+    <script>
         function menuTamanho() {
             if (window.innerWidth >= 768) {
                 itens.style.display = 'block'
@@ -50,5 +51,6 @@
                 }
         }
     </script>
+    
 </body>
 </html>
