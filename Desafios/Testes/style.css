@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+*{
+    background-color: grey;
+}
+
+header{
+    font-family:'Courier New', Courier, monospace;
+    color: white;
+}
+
+ul {
+    flex-direction: row;
+}
+
+nav > ul > li > a {
+    background-color: aqua;
+    display: inline-block;
+    text-decoration: none;
+}
+
